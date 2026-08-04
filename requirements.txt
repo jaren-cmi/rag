@@ -1,0 +1,16 @@
+# MinerU 文档解析
+magic-pdf[full]
+
+# 向量数据库
+pymilvus>=2.5.0
+
+# BGE-M3 (dense+sparse embedding) + bge-reranker 重排序
+FlagEmbedding
+
+# VLM / LLM 调用（可替换为本地 Qwen-VL）
+openai
+
+# 图像与表格处理
+pillow
+pandas
+lxml
